@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocStor App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+
+</head>
+<body onload="carregar()">
+
+    <form id="myform" class="container">
+        <h1>Insira os seus dados</h1>
+        <label for="name">
+            Nome
+            <input type="text" id="name" class="input">
+        </label>
+    
+        <label for="age">
+            Idade
+            <input type="number" id="age" class="input">
+        </label>
+        
+        <div class="botes">
+            <button type="button" class="btn" onclick="salvar()">Salar</button>
+            <button type="button" class="btn" onclick="showMensage()">Mostrar dados</button>
+        </div>
+    </form>
+
+    <div id="mensagem" class="container"> 
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

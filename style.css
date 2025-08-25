@@ -1,0 +1,76 @@
+@charset "UTF-8";
+
+*{
+    font-family: "Poppins", Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    color:#58535c;
+}
+
+body{
+    background-image: linear-gradient(180deg, #12235a, #641b72);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+h1, h2, h4{
+    color: #12235a;
+}
+
+.container{
+    width: 400px;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.4rem;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 50px;
+}
+
+input.input{
+    border-radius: 5px;
+    outline: none;
+    font-size: 17px;
+    color:#58535c;
+    border: 2px solid #5e2c8a83;
+}
+
+input.input:focus{
+    outline: none;
+    border: 2px solid #5e2c8a83;
+}
+
+button.btn{
+    border: none;
+    color: #12235a;
+    font-size: 12pt;
+    padding: 10px 20px;
+    border-radius: 12px;
+    transition: all 0.5s;
+    font-weight: 500;
+
+    &:hover{
+        /*background-color: #12235a;*/
+         background-image: linear-gradient(180deg, #12235a, #641b72);
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        color: #fff;
+    }
+}
+
+p#erromsg{
+    color:red;
+}
+
+#mensagem{
+    visibility: hidden;
+}
