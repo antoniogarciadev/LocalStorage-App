@@ -12,6 +12,7 @@
 
     <form id="myform" class="container">
         <h1>Insira os seus dados</h1>
+        <input type="text" id="id">
         <label for="name">
             Nome
             <input type="text" id="name" class="input">
@@ -23,12 +24,19 @@
         </label>
         
         <div class="botes">
-            <button type="button" class="btn" onclick="salvar()">Salar</button>
-            <button type="button" class="btn" onclick="showMensage()">Mostrar dados</button>
+            <button type="button" class="btn" onclick="salvar()">Salvar</button>
+            <button type="button" class="btn" onclick="showData()">Mostrar dados</button>
+
+            <!-- Botões para editar os dados -->
+            <button type="button" class="btn" id="savebtn" onclick="saveEdit()">Salvar</button>
+            <button type="button" class="btn" id="cancelbtn">Cancelar</button>
         </div>
     </form>
 
-    <div id="mensagem" class="container"> 
+    <div id="dataContainer" >
+        <table class="tableData">
+            
+        </table> 
     </div>
 
     <script src="script.js"></script>

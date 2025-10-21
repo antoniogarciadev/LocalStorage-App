@@ -34,6 +34,9 @@ h1, h2, h4{
     padding: 30px;
     margin: 50px;
 }
+input#id {
+    display: none;
+}
 
 input.input{
     border-radius: 5px;
@@ -50,20 +53,20 @@ input.input:focus{
 
 button.btn{
     border: none;
-    color: #12235a;
+    color: #fff;
     font-size: 12pt;
     padding: 10px 20px;
     border-radius: 12px;
     transition: all 0.5s;
     font-weight: 500;
-
+    background-color: #12235a;
+    
     &:hover{
+        background-image: linear-gradient(180deg, #12235a, #641b72);
         /*background-color: #12235a;*/
-         background-image: linear-gradient(180deg, #12235a, #641b72);
         background-repeat: no-repeat;
         background-position: center;
         background-attachment: fixed;
-        color: #fff;
     }
 }
 
@@ -71,6 +74,81 @@ p#erromsg{
     color:red;
 }
 
-#mensagem{
-    visibility: hidden;
+#dataContainer{
+    width: 400px;
+    background-color: #ffffff;
+    align-items: center;
+    border-radius: 15px;
+    padding: 10px 10px;
+    margin: 50px;
+    display: none;
+}
+
+table.tableData {
+    width: 100%;
+    border-collapse: collapse;
+    box-shadow: 0 .2rem .4rem #d8d5d581;
+    background-color: #fff;
+}
+
+tr.data {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+thead tr{
+    background-color: #652b97f6;
+    border-radius: 30px;
+}
+
+thead tr th {
+    color: #fff;
+    text-align: center; 
+    padding: 5px;
+}
+
+tr td {
+    width: 80%;
+    text-align: center;
+}
+
+tbody tr {
+    box-shadow: none;
+    border-top: 2px solid #5e2c8a83;
+    &:hover{
+        background-color: #cfcfcf83;
+    }
+}
+
+div.actionButton {
+    display:flex;
+    flex-direction: row;
+    gap: 2px
+}
+
+button.btnAction{
+    border: solid .5px #5e2c8a83;
+    border-radius: 12px;
+    color: #fff;
+    background-color: #12235a;
+    font-size: 11pt;
+    padding: 5px 10px;
+    transition: all 0.5s;
+    font-weight: 300;
+    
+    &:hover{
+        background-color: #0c1b49;
+    }
+}
+
+#delBtn {
+    color: #fff;
+    background-color: red;
+    &:hover {
+        background-color: rgb(212, 8, 8);
+    }
+}
+
+#savebtn, #cancelbtn {
+    display: none;
 }
